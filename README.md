@@ -34,9 +34,9 @@ And also provide pickup/drop from:
 Learn More or Get Started
 
 Visit our website to know more:  
-[https://www.allattestations.com](https://www.allattestations.com)
+[https://www.greenlineattestations.com](https://www.greenlineattestations.com)
 
-Or explore this helpful blog on [certificate attestation cost and timeline in Dubai](https://www.allattestations.com/blog/cost-and-timeline-of-certificate-attestation-in-dubai/)**.
+Or explore this helpful blog on [certificate attestation cost and timeline in Dubai](https://www.greenlineattestations.com/blog/cost-and-timeline-of-certificate-attestation-in-dubai/)**.
 
 Contact Us
 +971 562777117
